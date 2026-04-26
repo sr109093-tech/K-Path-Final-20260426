@@ -8,7 +8,10 @@ android {
     namespace = "com.example.my_gps_app"
     // 최신 라이브러리 요구사항에 맞춤
     compileSdk = 36
-
+  
+ // 이 부분을 추가하거나 수정하세요!
+    ndkVersion = "28.2.13676358"
+   
     defaultConfig {
         applicationId = "com.example.my_gps_app"
         minSdk = flutter.minSdkVersion
